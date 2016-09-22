@@ -109,5 +109,5 @@ cwnu-drcom/
 ```
 那么可以进行编译了！！
 ```shell
-make TARGET=WIN IS_DEBUG=
+make CC=gcc TARGET=WIN IS_DEBUG=
 ```
