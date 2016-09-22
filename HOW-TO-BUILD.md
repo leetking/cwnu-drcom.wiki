@@ -20,7 +20,8 @@ git clone http://github.com/leetking/cwnu-drcom.git
 
 ```shell
 cd cwnu-drcom
-make TARGET=LINUX IS_DEBUG=
+make CC=gcc TARGET=LINUX IS_DEBUG=
+make install
 ```
 编译好的程序就在`dist`目录下。
 
