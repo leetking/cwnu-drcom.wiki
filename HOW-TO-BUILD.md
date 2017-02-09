@@ -1,8 +1,6 @@
 # 如何编译
 
-## linux
-
-这个很方便
+## \*nix系列
 
 ### 1. 下载源码
 
@@ -20,7 +18,7 @@ git clone http://github.com/leetking/cwnu-drcom.git
 
 ```shell
 cd cwnu-drcom
-make CC=gcc TARGET=LINUX IS_DEBUG=
+make TARGET=LINUX
 make install
 ```
 编译好的程序就在`dist`目录下。
@@ -28,9 +26,37 @@ make install
 ### 3. 安装？
 
 所谓的安装？你只需要把`dist`目录重命名为自己喜欢的名字，并复制到喜欢的地方
-
 添加环境变量就好了
 
+## openwrt
+
+生成openwrt的ipk包
+
+### 0. 搭建openwrt的开发环境
+
+既然选择自己生成ipk包，相信你已经有了环境，这里不赘述。
+
+### 1. 下载源码
+
+和\*nix一样，使用git来下载
+
+### 2. 编译
+
+由于路由器有各种各样的cpu型号，这里针对cpu架构来编译。
+
+#### A. MIPS的小端
+
+```shell
+cd cwnu-drcom
+make TARGET=OPENWRT MIPS=MSB
+```
+
+#### B. MIPS的大端
+
+```shell
+cd cwnu-drcom
+make TARGET=OPENWRT MIPS=LSB
+```
 
 ## windows
 
@@ -109,5 +135,5 @@ cwnu-drcom/
 ```
 那么可以进行编译了！！
 ```shell
-make CC=gcc TARGET=WIN IS_DEBUG=
+make TARGET=WIN
 ```
