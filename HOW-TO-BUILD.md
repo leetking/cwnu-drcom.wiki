@@ -38,7 +38,7 @@ make install
 
 ### 1. 下载源码
 
-和\*nix一样，使用git来下载
+和\*nix一样，使用git来下载。
 
 ### 2. 编译
 
@@ -48,14 +48,14 @@ make install
 
 ```shell
 cd cwnu-drcom
-make TARGET=OPENWRT MIPS=MSB
+make TARGET=OPENWRT MIPS=LSB
 ```
 
 #### B. MIPS的大端
 
 ```shell
 cd cwnu-drcom
-make TARGET=OPENWRT MIPS=LSB
+make TARGET=OPENWRT MIPS=MSB
 ```
 
 ## windows
