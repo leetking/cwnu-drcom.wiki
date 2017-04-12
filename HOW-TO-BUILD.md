@@ -6,20 +6,20 @@
 
 如果只是为了安装
 ```shell
-git clone -b master --depth=1 http://github.com/leetking/cwnu-drcom.git
+$ git clone -b master --depth=1 http://github.com/leetking/cwnu-drcom.git
 ```
 
 如果为了加入，可以clone整个开发历史
 ```shell
-git clone http://github.com/leetking/cwnu-drcom.git
+$ git clone http://github.com/leetking/cwnu-drcom.git
 ```
 
 ### 2. 配置编译
 
 ```shell
-cd cwnu-drcom
-make TARGET=LINUX
-make install
+$ cd cwnu-drcom
+$ make TARGET=LINUX
+$ make install
 ```
 编译好的程序就在`dist`目录下。
 
@@ -47,15 +47,15 @@ make install
 #### A. MIPS的小端
 
 ```shell
-cd cwnu-drcom
-make TARGET=OPENWRT MIPS=LSB
+$ cd cwnu-drcom
+$ make TARGET=OPENWRT MIPS=LSB
 ```
 
 #### B. MIPS的大端
 
 ```shell
-cd cwnu-drcom
-make TARGET=OPENWRT MIPS=MSB
+$ cd cwnu-drcom
+$ make TARGET=OPENWRT MIPS=MSB
 ```
 
 ## windows
@@ -97,15 +97,15 @@ github上搜索msys2就可以找到下载，当然也有[直达链接(32位版�
 
  这里才用的都是32位的，为了兼容吧!
  ```shell
- pacman -Sy
- pacman -S mingw-w64-i686-gcc mingw-w64-i686-make mingw-w64-i686-gtk2
- pacman -S git
+ $ pacman -Sy
+ $ pacman -S mingw-w64-i686-gcc mingw-w64-i686-make mingw-w64-i686-gtk2
+ $ pacman -S git
  ```
  如果上述有包没有安装成功，也许是包名错了，具体请用
  ```shell
- pacman -Ss mingw | grep gcc
- pacman -Ss mingw | grep make
- pacman -Ss mingw | grep gtk2
+ $ pacman -Ss mingw | grep gcc
+ $ pacman -Ss mingw | grep make
+ $ pacman -Ss mingw | grep gtk2
  ```
  查看，对应安装
 
@@ -117,11 +117,11 @@ github上搜索msys2就可以找到下载，当然也有[直达链接(32位版�
 
 和linux下下载源代码一样
 ```shell
-git clone http://github.com/leetking/cwnu-drcom.git
+$ git clone http://github.com/leetking/cwnu-drcom.git
 ```
 然后进入
 ```shell
-cd cwnu-drcom
+$ cd cwnu-drcom
 ```
 把下载的wpcap包解压到这个目录，并重命名为`wpcap`保证目录结构如下，*注意大小写*!
 ```
@@ -135,5 +135,5 @@ cwnu-drcom/
 ```
 那么可以进行编译了！！
 ```shell
-make TARGET=WIN
+$ make TARGET=WIN
 ```
