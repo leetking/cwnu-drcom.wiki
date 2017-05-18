@@ -61,6 +61,7 @@ $ make TARGET=OPENWRT MIPS=MSB
 ## windows
 
 **重要**
+
 不再支持windows，可以不用在意如何编译。
 
 windows用户不建议自己编译，毕竟环境不好搭建。
